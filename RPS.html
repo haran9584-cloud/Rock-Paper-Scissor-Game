@@ -1,0 +1,61 @@
+        <!DOCTYPE html>
+
+        <html>
+            <head>
+                <title> 
+        Advanced Rock paper and scissors 
+                </title>
+                <link rel="stylesheet" href="RPS.css">
+            </head>
+            <body>
+                <p class="first-line">
+                    Rock Paper Scissors
+                </p>
+        <button 
+        class="rock-button js-rock-button";
+        > 
+            <img class="rock-image" src="images/rock-emoji.png">
+                 
+                </button>
+                
+                <button 
+                
+                 class="rock-button  js-paper-button";>        
+                <img class="rock-image"  src="images/paper-emoji.png  ">
+                    
+                </button>
+
+                <button
+                 class="rock-button  js-scissors-button";
+                 >
+                <img  class="rock-image" src="images/scissors-emoji (1).png"> 
+                    
+                </button> 
+
+                <p class="js-result result-css"> 
+                     
+                </p> 
+                <p class="js-moves"> 
+                </p> 
+
+                 <p class="js-score scores-css"></p>  
+                 
+                <button  class="reset-css"  onclick=" 
+                score.wins = 0;  
+                score.losses = 0;   
+                score.ties = 0;     
+                localStorage.removeItem('score');    
+                updateScore();     
+                ">   
+                    Reset score    
+                </button>  
+
+        <buttom class="reset-css"
+        onclick="autoPlay()"
+        >   
+            Auto play
+        </buttom> 
+  
+            <script src="RPS.js"></script>  
+            </body>
+        </html>  
